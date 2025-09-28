@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta property="og:title" content="CodeKanit"/>
+    <meta property="og:description" content="CodeKanit"/>
+    <meta property="og:image" content="#"/>
+    <meta property="og:url" content="#"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627"/>
+
+    <!-- Google tag (gtag.js) -->
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+      <!-- <script src="https://cdn.babylonjs.com/recast.js"></script> -->
+    <title>Samiti's Gameboard</title>
+  </head>
+  <body>
+    <style>
+      /* body, html {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        position: relative;
+      } */
+
+      html, body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: "black";
+      }
+
+      #renderCanvas {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+
+      .html-ui {
+        position: absolute;
+        background: white;
+        border: 1px solid #ccc;
+        padding: 10px;
+      }
+
+      .babylon-html-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        pointer-events: none; /* เพื่อไม่ให้แทรกคลิกที่ canvas ถ้าไม่ต้องการ */
+      }
+
+      .babylon-html-overlay > * {
+        pointer-events: auto;
+      }
+
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-height: 100vh;
+      }
+
+      #customLoadingScreen {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: linear-gradient(135deg, #1e1e1e, #2b2b2b);
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        font-family: 'Kanit', sans-serif;
+      }
+
+    .loader-content {
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .brand {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #EF820E; /* Your brand color */
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+    
+    .spinner {
+      width: 50px;
+      height: 50px;
+      border: 6px solid #ccc;
+      border-top: 6px solid #EF820E;
+      border-radius: 50%;
+      margin: 0 auto 20px auto;
+      animation: spin 1s linear infinite;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #ddd;
+    }
+
+      /* Animations */
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      #babylonUnmuteButton {
+        display: none;
+      }
+
+      .spinner {
+        width: 100px; height: 100px;
+        border: 20px solid #ccc;
+        border-top: 20px solid #ef820e;
+        border-radius: 80%;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+
+    <canvas id="renderGame"></canvas>
+      <!-- <script type="module"  src="/recast.es6.js"></script> -->
+      <!-- <script src="/recast.js"></script> -->
+      <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

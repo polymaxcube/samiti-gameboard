@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".", // Base directory for resolving paths
+    "paths": {
+      "@/*": ["./src/*"] // Map @/ to the src/ directory
+    },
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+
+    /* Linting */
+    "strict": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": true,
+    "types": ["vite/client"]
+  },
+  "types": [
+    "babylonjs",
+    "babylonjs-gui"
+  ],
+  "include": ["src", "vite.config.ts"]
+
+
+}
